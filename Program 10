@@ -64,3 +64,14 @@ int main()
   printf("\n\nAttendance saved successfully.");   
   return 0;
 }      
+
+
+OUTPUT 
+===== REAL-TIME ATTENDANCE SYSTEM ===== Enter the number of students: 3 
+Enter student details: 
+Student 1 Roll Number: 101 Name: Arun Attendance (P/A): P 
+Student 2 Roll Number: 102 Name: Kumar Attendance (P/A): A 
+Student 3 Roll Number: 103 Name: Priya Attendance (P/A): P 
+===== ATTENDANCE REPORT ===== Roll No Name  Attendance 101   Arun  P 102   Kumar  A 103   Priya  P 
+Total Present = 2 Total Absent = 1 
+Attendance saved successfully
